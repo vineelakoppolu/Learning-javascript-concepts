@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>The Loan Eligibility Engine</h1>
+        <input placeholder="Enter your age" id="agein">
+        <input placeholder="enter your income" id="incomein">
+        <input placeholder="enter your credit score" id="scorein">
+        <button type="button" onClick="eligible()">CHECK ELIGIBILITY</button>
+        <p id="demo"></p>
+
+        <script>
+            function eligible(){
+            let age=Number(document.getElementById("agein").value)
+            let income=Number(document.getElementById("incomein").value)
+            let score=Number(document.getElementById("scorein").value)
+            let result;
+
+            if(age<21 || age>60){
+                result = "Rejected — age criteria not met"
+            }
+
+            else if(age>=21 && age<=60 && income>= 25000 && score>=700){
+                result="Eligible for loan"
+            }
+
+            else if(age>=21 && age<=60 && income>= 25000 && score<700){
+                result = "Conditionally eligible — improve credit score"
+            }
+            else if(age>=21 && age<=60 && income< 25000 && score>=700){
+                result = "Conditionally eligible — income too low"
+            }
+            else{
+                result="Not eligible"
+            }
+            document.getElementById("demo").innerHTML=result
+              
+            }
+        </script>
+
+
+    </body>
+</html>

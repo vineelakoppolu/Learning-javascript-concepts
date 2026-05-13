@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<h1>Grade and Remarks of your marks</h1>
+
+<input placeholder="enter your marks" id="marksin">
+<button type="button" onClick="results()">Show the Score</button>
+<p id="demo"></p>
+
+<script>
+function results(){
+    let marks= Number(document.getElementById("marksin").value)
+    let grade;
+    let remarks;
+   
+     if(marks>=90 && marks<=100) {
+     grade="A";
+     remarks="Outstanding"
+
+     }
+     else if (marks>=75 && marks<=89) {
+     grade="B";
+     remarks="Excellent"
+
+     }
+     else if(marks>=60 && marks<=74) {
+     grade="C";
+     remarks="Good"
+
+     }
+     else if(marks>=45 && marks<=59) {
+     grade="D";
+     remarks="Average"
+
+     }
+     else if(marks<45)
+     {
+        grade="F"
+        remarks="Fail"
+     }
+   
+     document.getElementById("demo").innerHTML="Grade: " + grade +"|Remark:" + remarks;
+}
+
+</script>
+
+
+</body>
+</html>

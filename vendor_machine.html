@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1> Vendor Machine</h1>
+        <input placeholder="enter Item 1,2 or 3" id="itemin">
+        <input placeholder="enter the Amount" id="moneyin">
+        <button onClick="vending()">BUY</button>
+        <p id="demo"></p>
+
+        <script>
+            function vending(){
+            let itemcode = Number(document.getElementById("itemin").value)
+            let money = Number(document.getElementById("moneyin").value)
+            let itemName;
+            let price;
+            let result;
+           
+
+            if(itemcode==1){
+                itemName="Water Bottle"
+                price=20
+            }
+            else if(itemcode==2){
+                itemName="Chips"
+                price=35
+            }
+            else if(itemcode==3){
+                itemName="Juice"
+                price=50
+            }
+            else{
+                result ="Enter the valid input"
+            }
+            let change=money-price;
+            
+            if (money==price){
+              result="Dispencing Item"
+            }
+            else if (money>price){
+                result = "Dispensing Item " + change
+            }
+
+            else if(money<price){
+                result = "Insufficient Funds Returning money" + money 
+            }
+          
+
+            document.getElementById("demo").innerHTML=result
+        }
+        </script>
+    </body>
+</html>

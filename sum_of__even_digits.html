@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Sum OF EVEN Digits</h1>
+        <input placeholder="Enter your number" id="numin">
+        <button type="button" OnClick="evensum()">Check Even Sum</button>
+        <p id="demo"></p>
+
+        <script>
+           function evensum(){
+            let num=document.getElementById("numin").value
+            let len= num.length
+            let evensum =0;
+            for(let i=0; i<len; i++){
+             
+                if(i%2==0){
+                   evensum+= Number(num[i])
+                }
+
+            }
+            document.getElementById("demo").innerHTML=evensum
+           }
+        </script>
+    </body>
+</html>

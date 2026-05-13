@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <body>
+
+        <h1>The Smart Electricity Bill Generator</h1>
+        <input placeholder="Enter Consumption Units" id="unitsin">
+        <button type="button" onClick="bill()">Check Final Bill</button>
+        <p id="demo"></p>
+
+        <script>
+         function bill(){
+         let units=document.getElementById("unitsin").value
+        let rate;
+         if(units<=100){
+
+            rate=1.50
+         }
+         else if(units>=101 && units<=200){
+            rate=2.50
+         }
+         else if(units>=201 && units<=300){
+            rate=4.00
+         }
+         else if(units>300){
+            rate=6.00
+         }
+
+         let result = (units*rate)+75
+
+         if(units>1000){
+            result += 0.15;
+         }
+         else if(units<=0){
+            result="No consumption this month";
+         }
+
+         document.getElementById("demo").innerHTML="Your Final Electricity Bill is" + result
+        }
+        </script>
+    </body>
+</html>

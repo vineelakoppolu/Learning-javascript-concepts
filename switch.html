@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+
+<h1>Switch STatements</h1>
+<p id="demo"></p>
+
+<script>
+let day;
+let date= new Date().getDay()
+
+switch(date){
+case 0:
+    day="Sunday";
+    break;
+case 1:
+    day="Monday";
+    break;
+ default:
+    day="neither"
+
+}
+
+document.getElementById("demo").innerHTML="Today date is" + day
+
+</script>
+</html>

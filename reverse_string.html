@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Reversing a String</h1>
+        <input placeholder="enter the string" id="strin">
+        <!-- <input placeholder="enter the Character" id="charin"> -->
+        <button type="button" onClick="reverse()">Click to Reverse</button>
+        <p id="demo"></p>
+
+        <script>
+          function reverse(){
+            let string=document.getElementById("strin").value
+            // let char=document.getElementById("charin").value
+            let text=" ";
+            let count=0
+           
+            let longestword="";
+            let length;
+            let maxlength =0;
+            let words = string.split(" ")
+            for(let i=0; i< string.length; i++) {
+               
+                if(!text.includes(string[i])){
+                    text+=string[i]
+                }
+
+
+                
+
+             
+                // count+=1
+            //    let str=words[i];
+            //    text+=str + '<br>';
+            // words[i] = words[i][0].toUpperCase() + words[i].slice(1);
+
+
+            //    if(str !='a' && str!='e' && str != 'i' && str!='o'&& str!='u'){
+            //     // count+=1
+            //     text+=str
+            //    }
+
+            // text+=str
+
+        //   length=str.length
+        //   if(length>maxlength){
+        //     maxlength= length
+        //     longestword=str
+        //   }
+
+            }
+           
+        //    let result = words.join(" ")
+
+         
+            document.getElementById("demo").innerHTML= text;
+          }
+        </script>
+    </body>
+</html>

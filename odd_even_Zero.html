@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<h1> Odd, Even, or Zero?</h1>
+
+<input placeholder="enter the number" id="numinput">
+<button type="button" onClick="checkNum()">Check the NUmber</button>
+
+<p id="demo"></p>
+
+<script>
+     function checkNum(){
+        let num = document.getElementById("numinput").value;
+        let result;
+
+        if(num==0){
+            result="Zero"
+        }
+        else if(num%2==0){
+            result="Even"
+        }
+        else{
+            result="Odd"
+        }
+        document.getElementById("demo").innerHTML="The Number is " + result
+             }
+</script>
+
+</html>
